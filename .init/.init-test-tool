@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/browser-sudoku-puzzle-218652-218714/sudoku_frontend"
+}
